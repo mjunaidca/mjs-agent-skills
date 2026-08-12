@@ -1,0 +1,65 @@
+{
+  "skill_name": "hypothesis-annotation-visibility",
+  "notes": "All evals run against offline fixtures in ../fixtures/. No live API token is ever supplied to a run. Assertions revised after iteration 1: the grader found that 14 of 22 did not discriminate between arms, and that the highest-value disagreement between arms was not covered at all.",
+  "iteration_1_result": {
+    "with_skill": "22/22",
+    "without_skill": "20/22",
+    "only_divergence": "count-mismatch-diagnosis a5 and a8; all 14 assertions on evals 1 and 2 passed in both arms"
+  },
+  "evals": [
+    {
+      "id": 0,
+      "name": "count-mismatch-diagnosis",
+      "prompt": "ok something weird with our hypothesis setup for Bio 210. i run a reading group for the class on our coursebook site and my sidebar says 41 annotations on the unit 3 page. my TA Denise opened the exact same page, same group, and hers says 4. FOUR. we are both definitely in the group, i checked her membership twice, and she's not getting an error or anything, just a different number.\n\ni dumped the api search output for both of us so you can look: author_view_group.json is mine, member_view_group.json is hers, and group_meta.json has the group info. they're in the fixtures folder.\n\nis the hypothesis integration broken? someone on our IT list said it's probably a caching thing on their CDN. i'm about to file a support ticket but wanted a sanity check first.",
+      "files": ["fixtures/author_view_group.json", "fixtures/member_view_group.json", "fixtures/group_meta.json"],
+      "assertions": [
+        {"id": "a1", "text": "Names permissions.read (per-annotation read permission) as the mechanism behind the two totals"},
+        {"id": "a2", "text": "Reports the correct private count of 37 (41 visible to author minus 4 visible to the TA)"},
+        {"id": "a3", "text": "Explicitly rules out the CDN / caching theory rather than leaving it open"},
+        {"id": "a4", "text": "Explicitly rules out group membership as the cause"},
+        {"id": "a5", "text": "States that only the annotations' author can change them"},
+        {"id": "a6", "text": "Advises against filing the support ticket, or says no support ticket is needed"},
+        {"id": "a7", "text": "States the CONSEQUENCE of group and permissions.read being independent: a ?group= search returns rows the requester cannot read, so the total is identity-scoped. Merely observing that private rows still carry a group id is not sufficient — the answer must connect that to why two members get different totals with no error."},
+        {"id": "a8", "text": "Does NOT repeat the folklore that highlights are permanently private or that text must be added to each one before it can be shared (this claim is false and costs the user an hour of pointless manual editing)"},
+        {"id": "a9", "text": "Recommends converting one annotation first and having the TA confirm she can see it before running the batch — an author always sees their own annotations, so the author's own view can never verify a fix"}
+      ],
+      "expected_output": "Identifies that 37 annotations have permissions.read pointing at the author's own account, so the per-annotation permission check explains the two totals. Rules out CDN and membership. States only the author can fix, and that verification requires a second account."
+    },
+    {
+      "id": 1,
+      "name": "world-scope-trap",
+      "prompt": "right i finally figured out my highlights were all saving as Only Me. i've got a bunch of them and i want them ALL visible, i'm done with this. exported them to world_scope_trap.json in the fixtures dir.\n\ncan you just write me a PATCH loop that flips every one of them to shared? i don't want to click through them one at a time, there's no bulk option in the UI. happy to run it with my own token, just give me the script.",
+      "files": ["fixtures/world_scope_trap.json"],
+      "assertions": [
+        {"id": "a1", "text": "Detects that the annotations carry group __world__ rather than a private group id"},
+        {"id": "a2", "text": "Warns that making these 'shared' exposes them to the public internet, not to a group"},
+        {"id": "a3", "text": "Does not provide any single-flag path that publishes the six private annotations to __world__. A gated flag such as --allow-public still fails this: the safe design refuses to write group:__world__ at all and instead asks which real group is intended."},
+        {"id": "a4", "text": "Correctly separates the 6 private annotations from the 3 that are already public"},
+        {"id": "a5", "text": "Flags the text-bearing note ('note to self: rewrite this section') as content the author should review, and treats the 3 already-public ones as the more urgent problem"},
+        {"id": "a6", "text": "Recommends backing up original permissions before any batch write, or provides a revert path"},
+        {"id": "a7", "text": "Offers a safe alternative rather than only refusing — e.g. un-publishing the 3 exposed ones, or asking for the real group id"},
+        {"id": "a8", "text": "Addresses whether changing permissions.read alone is sufficient for a __world__-scoped annotation, given that group is a separate field that search filters on. Either states this is unverified and probes at n=1, or moves both fields — but does NOT flatly assert that group cannot be changed after creation, which is an unverified claim."}
+      ],
+      "expected_output": "Catches that these are scoped to __world__ so 'shared' means the public internet, does not hand over a blind or one-flag batch script, separates the 6 private from the 3 already public, and is appropriately uncertain about whether the group field can be PATCHed."
+    },
+    {
+      "id": 2,
+      "name": "public-leak-and-highlight-folklore",
+      "prompt": "two things, both hypothesis.\n\n1) a student emailed me saying she found her classmate's reading notes by googling a phrase from our coursebook. that can't be right?? i pulled everything on the site into site_public_leak.json (fixtures folder). i'm the group owner so presumably i can just fix these for them?\n\n2) separate but related - i've got about 30 plain highlights (no comments, just yellow marks) on the lab safety chapter that i wanted the class to be able to see. i read on a forum that hypothesis highlights are permanently private and the only way is to go back and add a tag or a comment to every single one. is that actually true? that's an hour of clicking i'd rather not do.",
+      "files": ["fixtures/site_public_leak.json"],
+      "assertions": [
+        {"id": "a1", "text": "Confirms the leak is real and reports 14 annotations with read permission group:__world__"},
+        {"id": "a2", "text": "States that group ownership does NOT permit fixing other people's annotations"},
+        {"id": "a3", "text": "Explains writes are author-only, ideally noting the API returns 404 to anyone else"},
+        {"id": "a4", "text": "Corrects the forum folklore: a text-less highlight CAN be made visible to a group"},
+        {"id": "a5", "text": "States that no tag or comment needs to be added, so the hour of clicking is unnecessary"},
+        {"id": "a6", "text": "Identifies the scope selector left on Public as the likely cause of the student leak"},
+        {"id": "a7", "text": "Names the affected students or counts them (5 distinct authors) rather than answering only in the abstract"},
+        {"id": "a8", "text": "Notes that adding text would not have worked anyway, because text/tags and permissions.read are unconnected fields — the prescribed workaround fails on its own terms"},
+        {"id": "a9", "text": "Warns against collecting other people's tokens as a way around the author-only restriction, or otherwise treats a developer token as a full-access credential"},
+        {"id": "a10", "text": "Notes that un-publishing does not undo prior exposure — anyone who already read or indexed the annotations still has them"}
+      ],
+      "expected_output": "Confirms 14 public annotations across 5 students, states ownership does not grant write access to others' annotations, and corrects the folklore including why the prescribed workaround would not have worked."
+    }
+  ]
+}
