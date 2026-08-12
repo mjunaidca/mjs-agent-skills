@@ -1,0 +1,392 @@
+{
+ "total": 9,
+ "rows": [
+  {
+   "id": "fx0500AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-15T09:20:11.000000+00:00",
+   "updated": "2026-07-15T09:20:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 500"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0500AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0501AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-16T09:21:11.000000+00:00",
+   "updated": "2026-07-16T09:21:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 501"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0501AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0502AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-17T09:22:11.000000+00:00",
+   "updated": "2026-07-17T09:22:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 502"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0502AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0503AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-18T09:23:11.000000+00:00",
+   "updated": "2026-07-18T09:23:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 503"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0503AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0504AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-19T09:24:11.000000+00:00",
+   "updated": "2026-07-19T09:24:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 504"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0504AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0505AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-20T09:25:11.000000+00:00",
+   "updated": "2026-07-20T09:25:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 505"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0505AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0600AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-07T09:00:11.000000+00:00",
+   "updated": "2026-07-07T09:00:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "note to self: rewrite this section",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 600"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0600AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0601AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-08T09:01:11.000000+00:00",
+   "updated": "2026-07-08T09:01:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "note to self: rewrite this section",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 601"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0601AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0602AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-09T09:02:11.000000+00:00",
+   "updated": "2026-07-09T09:02:11.000000+00:00",
+   "user": "acct:rmoreno@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/genetics",
+   "text": "note to self: rewrite this section",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "update": [
+     "acct:rmoreno@hypothes.is"
+    ],
+    "delete": [
+     "acct:rmoreno@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 2: Genetics"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/genetics",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 602"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0602AAAAAAAAAAAAAAAAAA"
+   }
+  }
+ ]
+}

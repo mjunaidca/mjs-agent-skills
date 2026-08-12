@@ -1,0 +1,607 @@
+{
+ "total": 14,
+ "rows": [
+  {
+   "id": "fx0700AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-26T09:40:11.000000+00:00",
+   "updated": "2026-07-26T09:40:11.000000+00:00",
+   "user": "acct:dlin@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/method",
+   "text": "this part is unclear",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:dlin@hypothes.is"
+    ],
+    "update": [
+     "acct:dlin@hypothes.is"
+    ],
+    "delete": [
+     "acct:dlin@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 1: Scientific Method"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/method",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 700"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0700AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0701AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-27T09:41:11.000000+00:00",
+   "updated": "2026-07-27T09:41:11.000000+00:00",
+   "user": "acct:pkaur@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "wait why does this matter",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "update": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "delete": [
+     "acct:pkaur@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 701"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0701AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0702AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-01T09:42:11.000000+00:00",
+   "updated": "2026-07-01T09:42:11.000000+00:00",
+   "user": "acct:tobrien@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/lab",
+   "text": "good example",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "update": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "delete": [
+     "acct:tobrien@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Lab Safety"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/lab",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 702"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0702AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0703AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-02T09:43:11.000000+00:00",
+   "updated": "2026-07-02T09:43:11.000000+00:00",
+   "user": "acct:jwmbeki@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/method",
+   "text": "ask in office hours",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "update": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "delete": [
+     "acct:jwmbeki@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 1: Scientific Method"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/method",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 703"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0703AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0704AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-03T09:44:11.000000+00:00",
+   "updated": "2026-07-03T09:44:11.000000+00:00",
+   "user": "acct:sarafi@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "??",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:sarafi@hypothes.is"
+    ],
+    "update": [
+     "acct:sarafi@hypothes.is"
+    ],
+    "delete": [
+     "acct:sarafi@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 704"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0704AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0705AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-04T09:45:11.000000+00:00",
+   "updated": "2026-07-04T09:45:11.000000+00:00",
+   "user": "acct:dlin@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/lab",
+   "text": "reread before exam",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:dlin@hypothes.is"
+    ],
+    "update": [
+     "acct:dlin@hypothes.is"
+    ],
+    "delete": [
+     "acct:dlin@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Lab Safety"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/lab",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 705"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0705AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0706AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-05T09:46:11.000000+00:00",
+   "updated": "2026-07-05T09:46:11.000000+00:00",
+   "user": "acct:pkaur@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/method",
+   "text": "matches lecture 4",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "update": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "delete": [
+     "acct:pkaur@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 1: Scientific Method"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/method",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 706"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0706AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0707AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-06T09:47:11.000000+00:00",
+   "updated": "2026-07-06T09:47:11.000000+00:00",
+   "user": "acct:tobrien@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "this part is unclear",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "update": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "delete": [
+     "acct:tobrien@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 707"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0707AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0708AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-07T09:48:11.000000+00:00",
+   "updated": "2026-07-07T09:48:11.000000+00:00",
+   "user": "acct:jwmbeki@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/lab",
+   "text": "wait why does this matter",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "update": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "delete": [
+     "acct:jwmbeki@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Lab Safety"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/lab",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 708"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0708AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0709AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-08T09:49:11.000000+00:00",
+   "updated": "2026-07-08T09:49:11.000000+00:00",
+   "user": "acct:sarafi@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/method",
+   "text": "good example",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:sarafi@hypothes.is"
+    ],
+    "update": [
+     "acct:sarafi@hypothes.is"
+    ],
+    "delete": [
+     "acct:sarafi@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 1: Scientific Method"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/method",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 709"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0709AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0710AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-09T09:50:11.000000+00:00",
+   "updated": "2026-07-09T09:50:11.000000+00:00",
+   "user": "acct:dlin@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "ask in office hours",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:dlin@hypothes.is"
+    ],
+    "update": [
+     "acct:dlin@hypothes.is"
+    ],
+    "delete": [
+     "acct:dlin@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 710"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0710AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0711AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-10T09:51:11.000000+00:00",
+   "updated": "2026-07-10T09:51:11.000000+00:00",
+   "user": "acct:pkaur@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/lab",
+   "text": "??",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "update": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "delete": [
+     "acct:pkaur@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Lab Safety"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/lab",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 711"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0711AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0712AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-11T09:52:11.000000+00:00",
+   "updated": "2026-07-11T09:52:11.000000+00:00",
+   "user": "acct:tobrien@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/method",
+   "text": "reread before exam",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "update": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "delete": [
+     "acct:tobrien@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 1: Scientific Method"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/method",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 712"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0712AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0713AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-12T09:53:11.000000+00:00",
+   "updated": "2026-07-12T09:53:11.000000+00:00",
+   "user": "acct:jwmbeki@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "matches lecture 4",
+   "tags": [],
+   "group": "__world__",
+   "permissions": {
+    "read": [
+     "group:__world__"
+    ],
+    "admin": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "update": [
+     "acct:jwmbeki@hypothes.is"
+    ],
+    "delete": [
+     "acct:jwmbeki@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 713"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0713AAAAAAAAAAAAAAAAAA"
+   }
+  }
+ ]
+}

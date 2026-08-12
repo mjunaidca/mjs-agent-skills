@@ -76,13 +76,14 @@ Skills about skills.
 | `creating-skills` | "create a skill", "new skill" | Skill structure, verification |
 | `installing-skill-tracker` | "track skill usage" | Activity logging |
 
-### Integration (2)
+### Integration (3)
 External service patterns.
 
 | Skill | Trigger | Key Value |
 |-------|---------|-----------|
 | `building-mcp-servers` | "MCP server", "tool server" | FastMCP patterns |
 | `internal-comms` | "status report", "leadership update" | Company formats |
+| `hypothesis-annotation-visibility` | "hypothes.is", "annotations missing", "I see 5 they see 149" | Corrects 3 wrong API beliefs; backup-first fixes |
 
 ---
 

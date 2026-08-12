@@ -1,0 +1,177 @@
+{
+ "total": 4,
+ "rows": [
+  {
+   "id": "fx0038AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-12T09:38:11.000000+00:00",
+   "updated": "2026-07-12T09:38:11.000000+00:00",
+   "user": "acct:dlin@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "Is osmosis always passive?",
+   "tags": [],
+   "group": "Kx9mQr2p",
+   "permissions": {
+    "read": [
+     "group:Kx9mQr2p"
+    ],
+    "admin": [
+     "acct:dlin@hypothes.is"
+    ],
+    "update": [
+     "acct:dlin@hypothes.is"
+    ],
+    "delete": [
+     "acct:dlin@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 38"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0038AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0039AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-13T09:39:11.000000+00:00",
+   "updated": "2026-07-13T09:39:11.000000+00:00",
+   "user": "acct:dlin@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "confused about the diagram here",
+   "tags": [],
+   "group": "Kx9mQr2p",
+   "permissions": {
+    "read": [
+     "group:Kx9mQr2p"
+    ],
+    "admin": [
+     "acct:dlin@hypothes.is"
+    ],
+    "update": [
+     "acct:dlin@hypothes.is"
+    ],
+    "delete": [
+     "acct:dlin@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 39"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0039AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0040AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-14T09:40:11.000000+00:00",
+   "updated": "2026-07-14T09:40:11.000000+00:00",
+   "user": "acct:pkaur@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "This clarified it, thanks",
+   "tags": [],
+   "group": "Kx9mQr2p",
+   "permissions": {
+    "read": [
+     "group:Kx9mQr2p"
+    ],
+    "admin": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "update": [
+     "acct:pkaur@hypothes.is"
+    ],
+    "delete": [
+     "acct:pkaur@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 40"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0040AAAAAAAAAAAAAAAAAA"
+   }
+  },
+  {
+   "id": "fx0041AAAAAAAAAAAAAAAAAA",
+   "created": "2026-07-15T09:41:11.000000+00:00",
+   "updated": "2026-07-15T09:41:11.000000+00:00",
+   "user": "acct:tobrien@hypothes.is",
+   "uri": "https://coursebook.riverbend.edu/ch/transport",
+   "text": "typo: 'concnetration'",
+   "tags": [],
+   "group": "Kx9mQr2p",
+   "permissions": {
+    "read": [
+     "group:Kx9mQr2p"
+    ],
+    "admin": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "update": [
+     "acct:tobrien@hypothes.is"
+    ],
+    "delete": [
+     "acct:tobrien@hypothes.is"
+    ]
+   },
+   "document": {
+    "title": [
+     "Unit 3: Cell Transport"
+    ]
+   },
+   "target": [
+    {
+     "source": "https://coursebook.riverbend.edu/ch/transport",
+     "selector": [
+      {
+       "type": "TextQuoteSelector",
+       "exact": "passage 41"
+      }
+     ]
+    }
+   ],
+   "links": {
+    "incontext": "https://hyp.is/fx0041AAAAAAAAAAAAAAAAAA"
+   }
+  }
+ ]
+}
